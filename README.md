@@ -29,5 +29,6 @@ Before moving to Germany for my Master's in AI, I spent 14 months as a **Solutio
 
 ## Connect
 
+- **Portfolio Website:** [akashscherian.github.io/akash-portfolio](https://akashscherian.github.io/akash-portfolio/)
 - **LinkedIn:** [linkedin.com/in/akash-s-cherian-a119b2118](https://www.linkedin.com/in/akash-s-cherian-a119b2118)
 - **Email:** [akashscherian@gmail.com](mailto:akashscherian@gmail.com)
