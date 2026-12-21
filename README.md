@@ -14,8 +14,8 @@ Before moving to Germany for my Master's in AI, I spent 14 months as a **Solutio
 | **[PharmAudit](https://github.com/akashscherian/pharma-data-integrity-audit)** | Full-stack **21 CFR Part 11 & ALCOA+** batch-record audit platform with a YAML rule engine, Isolation Forest ML anomaly detection, and Claude/GPT-4o extraction for PDFs & handwritten forms. | Python, Flask, scikit-learn, pandas, SQLite |
 | **[Agri-Bot 2.0](https://github.com/akashscherian/AgriBot2.0)** | Autonomous plant-health monitoring & automated irrigation robot *(Bachelor's thesis project, **IEEE Xplore co-author**)* with dual-port Flask dashboards and a custom CNN leaf-disease classifier. | Python, TensorFlow/Keras, Flask, OpenCV, Raspberry Pi |
 | **[Network Packet Analyzer](https://github.com/akashscherian/Network-Packet-Analyzer)** | Real-time packet capture, protocol filtering, suspicious-traffic detection, and `.pcap` export with an interactive dashboard and safe demo mode. | Python, Scapy, Streamlit, Plotly |
-| **[Skin Disease Prediction](https://github.com/akashscherian/Skin-disease-Prediction)** | CNN classifier trained on the DermaNet dataset with a Telegram bot interface for image-based inference. | Python, TensorFlow/Keras, Jupyter |
-| **[Shamir's Secret Sharing Solver](https://github.com/akashscherian/Lagrange-Interpolation-Secret-Sharing-Solver)** | Polynomial constant-term solver using Lagrange interpolation across multi-base encoded inputs. | JavaScript, Node.js |
+| **[Skin Disease Prediction](https://github.com/akashscherian/Skin-disease-Prediction)** | Two-class skin image classifier (InceptionV3 fine-tuned on DermaNet) with a Telegram bot for photo predictions. | Python, TensorFlow/Keras, Jupyter |
+| **[Shamir's Secret Sharing Solver](https://github.com/akashscherian/Lagrange-Interpolation-Secret-Sharing-Solver)** | Rebuilds a hidden secret from a few shares using exact Lagrange interpolation, with tests. | JavaScript, Node.js |
 
 ---
 
