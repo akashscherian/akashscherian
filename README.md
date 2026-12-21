@@ -14,7 +14,7 @@ Rüsselsheim am Main (near Frankfurt, Mainz and Darmstadt) · 20 h/week in semes
 | | |
 | :--- | :--- |
 | **[PharmAudit](https://github.com/akashscherian/pharma-data-integrity-audit)** | Checks pharma batch records (spreadsheets, PDFs, photos) against 14 data integrity rules and explains every problem it finds. <br> `Python` `Flask` `scikit-learn` `Claude / GPT-4o` |
-| **[AgriBot 2.0](https://github.com/akashscherian/AgriBot2.0)** | Raspberry Pi robot that spots leaf disease and waters dry soil. Bachelor's team project; I worked on the ML model and dashboard and co-authored the IEEE paper. <br> `Python` `TensorFlow` `OpenCV` `Raspberry Pi` |
+| **[AgriBot 2.0](https://github.com/akashscherian/AgriBot2.0)** | Raspberry Pi robot that spots leaf disease and waters dry soil. Bachelor's team project; I worked on the ML model and dashboard and co-authored the [IEEE paper](https://ieeexplore.ieee.org/document/10896026/) about it. <br> `Python` `TensorFlow` `OpenCV` `Raspberry Pi` |
 | **[Network Packet Analyzer](https://github.com/akashscherian/Network-Packet-Analyzer)** | Live network traffic dashboard that flags possible port scans, with a demo mode that needs no admin rights. <br> `Python` `Scapy` `Streamlit` |
 
 ## What I work with
