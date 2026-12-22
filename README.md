@@ -2,7 +2,7 @@
 
 **I put AI to work in pharma factories, where every record has to be right.**
 
-I'm studying for an M.Eng. in Artificial Intelligence at Hochschule RheinMain. Before that I spent 14 months as a Solutions Architect at Leucine AI, taking pharma sites from paper records to software: 300+ logbooks digitised, and validation write-ups cut from 3–4 hours to seconds.
+I'm studying for an M.Eng. in Artificial Intelligence at Hochschule RheinMain. Before that I spent 14 months as a Solutions Architect at Leucine AI, taking pharma sites from paper records to software: 500+ logbooks digitised, and validation write-ups cut from 3–4 hours to seconds.
 
 **Looking for a Werkstudent role**
 Rüsselsheim am Main (near Frankfurt, Mainz and Darmstadt) · 20 h/week in semester, full-time in breaks · available now
