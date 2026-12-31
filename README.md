@@ -6,7 +6,7 @@ I spent 14 months as a Solutions Architect at Leucine AI, a B2B software company
 
 - Took a US customer's rollout from the first call to go-live
 - Rebuilt 500+ paper logbooks as electronic logs
-- Built a web tool in React and Python that cut a 3–4 hour writing task to seconds
+- Used AI coding tools to build a web tool in React and Python that cut a 3–4 hour writing task to seconds
 
 Now I'm studying for an M.Eng. in AI and Advanced Information Technologies at Hochschule RheinMain.
 
